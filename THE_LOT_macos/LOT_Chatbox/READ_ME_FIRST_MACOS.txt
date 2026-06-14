@@ -355,7 +355,19 @@ Terminal will open.
 
 ---
 
-# Step 7 — Navigate To The THE LOT Folder
+# Step 7 — Navigate To The LOT_Chatbox Folder
+
+Open the extracted THE LOT folder.
+
+Then open:
+
+LOT_Chatbox
+
+You should see:
+
+run_the_lot.command
+
+Open Terminal.
 
 Type:
 
@@ -363,15 +375,33 @@ cd
 
 Press Space once.
 
-Now drag the extracted THE LOT folder into the Terminal window.
+Now drag the LOT_Chatbox folder directly into the Terminal window.
 
 The path will automatically appear.
 
 Press Enter.
 
-You should now be inside the THE LOT folder.
+You should now be inside the LOT_Chatbox folder.
 
----
+You can verify this by typing:
+
+ls
+
+Press Enter.
+
+You should see files such as:
+
+run_the_lot.command
+
+README.md
+
+system_prompt.txt
+
+engine
+
+ui
+
+If you see run_the_lot.command listed, you are in the correct folder.
 
 # Step 8 — Remove Apple's Quarantine Flag
 
@@ -635,7 +665,7 @@ ollama pull llama3.2:1b
 
 ## Launcher Does Not Open
 
-Make sure you are inside the THE LOT folder.
+Make sure you are inside the LOT_Chatbox folder.
 
 Run:
 
