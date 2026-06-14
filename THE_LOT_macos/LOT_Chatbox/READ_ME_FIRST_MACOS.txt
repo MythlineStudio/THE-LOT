@@ -337,7 +337,7 @@ Open that folder.
 
 You should see:
 
-run_the_lot.command
+LOT_Chatbox
 
 ---
 
